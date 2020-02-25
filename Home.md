@@ -47,7 +47,7 @@ Finally, the linguistic variable must be added to the `FuzzySystem`, by specifyi
 FuzzySys.add_linguistic_variable( "specificterm", LV_1 )
 ```
 
-Now, the fuzzy reasoner can exploit the term to build rules. For instance, we can build the following rule:
+Now, the fuzzy reasoner can exploit the term to build rules. For instance, we can specify the following rules:
 
 ```
 RULE_1 = "IF specificterm IS high THEN (consequent IS high_cons)"
