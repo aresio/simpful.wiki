@@ -56,7 +56,7 @@ RULE_2 = "IF specificterm IS low THEN (consequent IS low_cons)"
 
 Please note that the keywords "IF", "IS" and "THEN" must be capitalized.
 
-The information about consequents for the Takagi-Sugeno inference can be specified using crisp output values (i.e., 0-order Sugeno) or custom functions. For instance:
+The information about consequents for the Takagi-Sugeno inference can be specified using crisp output values (i.e., 0-order systems) or custom functions (i.e., first- or higher order systems). For instance:
 
 ```
 FuzzySys.set_crisp_output_value("low_cons", 0)
