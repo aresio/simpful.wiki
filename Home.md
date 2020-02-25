@@ -50,9 +50,11 @@ FuzzySys.add_linguistic_variable( "specificterm", LV_1 )
 Now, the fuzzy reasoner can exploit the term to build rules. For instance, we can build the following rule:
 
 ```
-RULE_1 = "IF specificterm IS high THEN (consequent is high_cons)"
-RULE_2 = "IF specificterm IS low THEN (consequent is low_cons)"
+RULE_1 = "IF specificterm IS high THEN (consequent IS high_cons)"
+RULE_2 = "IF specificterm IS low THEN (consequent IS low_cons)"
 ```
+
+Please note that the keywords "IF", "IS" and "THEN" must be capitalized.
 
 The information about consequents for the Takagi-Sugeno inference can be specified using crisp output values (i.e., 0-order Sugeno) or custom functions. For instance:
 
