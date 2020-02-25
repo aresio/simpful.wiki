@@ -13,7 +13,7 @@ Simpful can be installed with pip:
 The first step is to import Simpful and create a `FuzzySystem` object:
 
 ```
-from Simpful import *
+from simpful import *
 ...
 FuzzySys = FuzzySystem()
 ```
