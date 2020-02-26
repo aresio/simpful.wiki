@@ -76,7 +76,7 @@ FuzzySys.set_variable("specificterm", 1)
 result = FuzzySys.Sugeno_inference(["consequent"])
 ```
 
-## Optional arguments
+## Plotting and optional arguments
 
 In order to exploit the plotting facilities, some additional arguments can be used. For instance, it is possible to specify the universe of discourse of a LinguisticVariable: 
 
