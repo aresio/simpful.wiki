@@ -84,8 +84,8 @@ In order to exploit the plotting facilities, some additional arguments can be us
 FuzzySys.add_linguistic_variable( "specificterm", LV_1, universe_of_discourse=[-100, 100] )
 ```
 
-Figures for the whole system can be plotted to a file by using the `produce_figure()` method of `FuzzySystem`:
+A figure summarizing all linguistic variables of the system can be plotted to a file by using the `produce_figure()` method of `FuzzySystem`:
 
 ```
-FuzzySystem.produce_figure("filename.pdf")
+FuzzySys.produce_figure("filename.pdf")
 ```
